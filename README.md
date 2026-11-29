@@ -20,11 +20,11 @@ Zoho Invoice, Vyapar or Tally's invoicing. It creates **GST-compliant tax invoic
 
 ## 📸 Screenshots
 
-<p align="center"><b>Dashboard: billed vs collected, receivables ageing and GST collected</b><br/><img src="docs/screenshots/1_dashboard.jpg" alt="InvoiceFlow dashboard" width="100%"/></p>
+<p align="center"><b>Dashboard: billed vs collected, receivables ageing and GST collected</b><br/><img src="docs/screenshots/1_dashboard.png" alt="InvoiceFlow dashboard" width="100%"/></p>
 
-| Invoices with live payment status | Printable A4 tax invoice with UPI QR |
+| Invoice builder: GST type decided automatically | Printable A4 tax invoice with UPI QR |
 |---|---|
-| ![Invoice list](docs/screenshots/2_invoices.jpg) | ![Tax invoice](docs/screenshots/3_tax_invoice.jpg) |
+| ![Invoice builder](docs/screenshots/2_invoice_builder.png) | ![Tax invoice](docs/screenshots/3_tax_invoice.png) |
 
 ## ❗ Problem statement
 Lakhs of small businesses still make invoices in Word or Excel. This leads to:
