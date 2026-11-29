@@ -157,6 +157,7 @@ total        = round(taxable + tax) → difference shown as "Round off"
 ```
 
 ## 🚀 How to run
+> Requires PHP 8+ with the pdo_sqlite extension enabled.
 1. Double-click **`start.bat`**, or open a terminal in this folder and run:
    ```
    php -S localhost:8002
@@ -167,14 +168,6 @@ total        = round(taxable + tax) → difference shown as "Round off"
 > An internet connection is needed for Google Fonts, React and the QR library (CDN).
 > To reset all demo data, stop the server and delete `invoiceflow.db`.
 
-## 🎬 Demo walkthrough
-1. **Dashboard**: explain billed vs collected, ageing and GST collected.
-2. **New invoice** for *Chennai Silks* (Tamil Nadu): the note says **CGST + SGST**. Switch the client to *Bengaluru Byte Labs* (Karnataka) and it changes to **IGST** instantly.
-3. Add products, a discount and change quantities. Watch totals and the amount in words update live, then **Create invoice**.
-4. **Print / PDF**: show the A4 tax invoice, HSN tax table and UPI QR (scan it with GPay or PhonePe to show the amount pre-filled).
-5. **Record payment** of part of the amount and the status becomes *Partial*. Pay the rest and it becomes *Paid* with a PAID stamp on the print.
-6. **Invoices → Overdue**: open one and show the payment reminder message.
-7. **Clients → Add client**: type a GSTIN starting with `29` and the state auto-selects Karnataka. A mismatched GSTIN is rejected.
 
 ---
 
