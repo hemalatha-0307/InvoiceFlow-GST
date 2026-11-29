@@ -26,6 +26,7 @@ Zoho Invoice, Vyapar or Tally's invoicing. It creates **GST-compliant tax invoic
 |---|---|
 | ![Invoice builder](docs/screenshots/2_invoice_builder.png) | ![Tax invoice](docs/screenshots/3_tax_invoice.png) |
 
+
 ## ❗ Problem statement
 Lakhs of small businesses still make invoices in Word or Excel. This leads to:
 - **Wrong GST**: choosing CGST + SGST vs IGST by hand, calculation and rounding mistakes
